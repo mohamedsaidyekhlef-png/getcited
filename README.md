@@ -357,4 +357,4 @@ Live mode is optional and uses your key. getcited never stores it or writes it t
 
 ## License
 
-[MIT](LICENSE) © 2026 Mohamed Said Yekhlef
+[MIT](LICENSE) © 2026 Mohamed Said Yekhlef, who also builds [SCAIROS](https://www.scairos.com) and [Insoryx](https://www.insoryx.com), a commercial insurance cost site whose [Cost Index](https://www.insoryx.com/research/insurance-cost-index) is written to be quoted.
